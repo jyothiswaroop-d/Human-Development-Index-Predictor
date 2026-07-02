@@ -1,0 +1,31 @@
+
+# Core data science stack (for HDI_Predictor.ipynb)
+numpy==2.2.6
+pandas==2.3.0
+matplotlib==3.10.3
+seaborn==0.13.2
+scikit-learn==1.7.0
+openpyxl
+
+# Web app dependencies (for app.py)
+Flask==3.1.1
+
+
+Installation Commands
+1) If you want to install only notebook dependencies
+python -m pip install pandas numpy matplotlib seaborn scikit-learn openpyxl
+2) If you want only Flask app dependencies
+python -m pip install flask pandas
+
+Verification commands
+1) Check pandas (for notebook)
+python -c "import pandas; print(pandas.__version__)"
+2) Check Flask + pandas (for app)
+python -c "import flask, pandas; print('All packages installed successfully!')"
+
+
+
+
+
+to run the file 
+python app.py
