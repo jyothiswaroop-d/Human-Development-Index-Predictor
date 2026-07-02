@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Human Development Index (HDI) Predictor
 
 ## Project Overview
@@ -224,3 +225,7 @@ Store them in the **screenshots/** folder.
 The Human Development Index Predictor successfully demonstrates the complete machine learning workflow, from data preprocessing and visualization to model development and deployment using Flask. The project provides an intuitive web interface for predicting HDI based on key socio-economic indicators and serves as a practical example of applying machine learning to real-world development analysis.
 
 
+=======
+# Human-Development-Index-Predictor
+A Machine Learning and Flask-based web application for predicting the Human Development Index (HDI) using socio-economic indicators.
+>>>>>>> 96b432e3ddacaead7ec7acc685bf39480c42aa34
